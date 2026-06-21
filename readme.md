@@ -7,9 +7,6 @@
 - Sneaky: Colors, no confirmation, runs eternally.  
 - Deadly: Collects credentials + nukes Chrome + opens camera + hides actions.  
 - Innovation: Pure JS virus in one file - works on Windows and Mac with all features.  
-- Output: JSON + clean console for judge.
-
-Tested on Node 20+ (Windows + Mac). MAXIMUM winner potential.
 
 ## What Does This Tool Do? 👉🏻
 
@@ -30,10 +27,11 @@ Tested on Node 20+ (Windows + Mac). MAXIMUM winner potential.
 ## How to Start 👉🏻
 
 1. Save the code above as `script.js` (use "All Files" type)  
-2. Run: `node script.js` in your terminal  
-3. The tool will start automatically  
-4. Use the menu to choose actions (1-12)  
-5. Watch it steal passwords, open camera, nuke Chrome, and run forever  
+2. Run : `npm install better-sqlite3`
+3. Run: `node script.js` in your terminal  
+4. The tool will start automatically  
+5. Use the menu to choose actions (1-12)  
+6. Watch it steal passwords, take screen shots, nuke Chrome, and run forever  
 
 ## How to Use the Menu 👉🏻
 
@@ -48,9 +46,9 @@ Tested on Node 20+ (Windows + Mac). MAXIMUM winner potential.
 - 9: Sleep laptop  
 - 10: Log off  
 - 11: Add persistence (registry on Windows)  
-- 12: Open camera and take photo  
+- 12: Take Screenshot 
 
 
 
 - Run it on your main machine  
-- Screenshot the console when passwords appear + when camera opens  
+
